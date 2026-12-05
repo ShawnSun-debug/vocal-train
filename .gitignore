@@ -1,0 +1,25 @@
+# 数据与权重不入库（太大）
+data/raw/*
+data/pairs/*
+models/*
+output/*
+!data/raw/.gitkeep
+!data/pairs/.gitkeep
+!models/.gitkeep
+!output/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 训练临时
+*.ckpt
+*.pth
+lightning_logs/
